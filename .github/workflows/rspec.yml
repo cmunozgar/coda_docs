@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: test
     container:
-      image: ruby:3.1.6
+      image: ruby:3.3.14
 
     steps:
       - uses: actions/checkout@v4
@@ -20,7 +20,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: vendor/bundle
-          key: bundle-${{ hashFiles('**/Gemfile.lock') }}
+          key: bundle-ruby-3.3.14-${{ hashFiles('**/Gemfile.lock') }}
 
       - name: Bundle install
         env:

@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary       = 'Coda Docs Api Gem'
   spec.description   = 'Coda Docs Api Gem'
   spec.homepage      = 'https://github.com/joinmonday/coda_docs'
-  spec.required_ruby_version = '>= 3.1'
+  spec.required_ruby_version = '>= 3.3.14'
 
   # Prevent pushing this gem to RubyGems.org. To allow pushes either set the 'allowed_push_host'
   # to allow pushing to a single host or delete this section to allow pushing to any host.

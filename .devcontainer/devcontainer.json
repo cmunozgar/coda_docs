@@ -1,4 +1,4 @@
 {
   "name": "minimal_ubuntu",
-  "image": "ruby:3.0.6"
+  "image": "ruby:3.3.14"
 }
